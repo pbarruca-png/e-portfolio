@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Princess Niña Dane Barruca | IT Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Floating Pill Navbar -->
+  <header>
+    <nav class="nav-pill">
+      <a href="#home" class="brand">nina<span>.dev</span></a>
+      <ul class="menu">
+        <li><a href="#home" class="active">Overview</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#casestudies">Case Studies</a></li>
+        <li><a href="#journey">Journey</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button id="mode-btn" class="mode-toggle" title="Switch Theme">🌙</button>
+    </nav>
+  </header>
+
+  <main class="container">
+
+    <!-- Bento Hero Section -->
+    <section id="home" class="bento-hero">
+      <div class="bento-box hero-main">
+        <div class="availability">
+          <span class="dot"></span> Available for IT & Web Projects
+        </div>
+        <h1>Princess Niña Dane <span>Barruca</span></h1>
+        <p class="subtitle">BS Information Technology • Web Developer & Systems Builder</p>
+        <p class="intro-copy">
+          Based in Butuan City, I build clean, responsive web applications, structured relational databases, and reliable network setups—turning complex requirements into practical digital tools.
+        </p>
+        <div class="cta-row">
+          <a href="#projects" class="btn-solid">Explore Projects ↗</a>
+          <a href="#contact" class="btn-ghost">Let's Talk</a>
+        </div>
+      </div>
+
+      <div class="bento-box hero-photo-card">
+        <div class="photo-arch">
+          <img src="nin.jpg" alt="Princess Niña Dane Barruca" onerror="this.style.display='none'" />
+        </div>
+        <div class="photo-caption">
+          <strong>Caraga State University</strong>
+          <span>Butuan City, PH</span>
+        </div>
+      </div>
+
+      <div class="bento-box stat-tile">
+        <span class="big-num">03</span>
+        <span class="stat-text">IT & Dev Roles</span>
+      </div>
+
+      <div class="bento-box stat-tile accent-tile">
+        <span class="big-num">04</span>
+        <span class="stat-text">Featured Systems</span>
+      </div>
+
+      <div class="bento-box stat-tile">
+        <span class="big-num">03</span>
+        <span class="stat-text">Tech Trainings</span>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="block-section">
+      <div class="section-title-row">
+        <span class="eyebrow">01 / PROFILE</span>
+        <h2>About Me</h2>
+      </div>
+
+      <div class="bento-two">
+        <div class="bento-box">
+          <h3>How I Approach Technology</h3>
+          <p class="body-p">
+            I am a dedicated BS Information Technology student who enjoys understanding both the visual interface users interact with and the backend logic that keeps data organized and secure.
+          </p>
+          <p class="body-p" style="margin-top: 0.9rem;">
+            Whether debugging C and Java programs, normalizing PostgreSQL schemas, or configuring network topologies, I value clean structure, adaptability, and continuous learning.
+          </p>
+        </div>
+
+        <div class="bento-box highlight-box">
+          <h3>Current Focus</h3>
+          <ul class="focus-list">
+            <li><span>🎓</span> <strong>Academic:</strong> BSIT at Caraga State University</li>
+            <li><span>💻</span> <strong>Stack:</strong> HTML, CSS, JavaScript, Java, C, SQL</li>
+            <li><span>🗄️</span> <strong>Database:</strong> PostgreSQL & pgAdmin 4</li>
+            <li><span>🌐</span> <strong>Networking:</strong> IPv4 Subnetting & Routing</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Skills Matrix -->
+    <section id="skills" class="block-section">
+      <div class="section-title-row">
+        <span class="eyebrow">02 / TOOLKIT</span>
+        <h2>Technical & Professional Skills</h2>
+      </div>
+
+      <div class="bento-box">
+        <div class="tab-bar">
+          <button class="tab-btn active" onclick="filterKit('all', this)">All Capabilities</button>
+          <button class="tab-btn" onclick="filterKit('dev', this)">Web & Programming</button>
+          <button class="tab-btn" onclick="filterKit('sys', this)">Database & Network</button>
+          <button class="tab-btn" onclick="filterKit('soft', this)">Workplace Strengths</button>
+        </div>
+
+        <div class="kit-grid" id="kit-grid">
+          <div class="kit-item" data-group="dev"><strong>HTML5 & CSS3</strong><span>Responsive Layouts</span></div>
+          <div class="kit-item" data-group="dev"><strong>JavaScript</strong><span>DOM & Public APIs</span></div>
+          <div class="kit-item" data-group="dev"><strong>Java</strong><span>Object-Oriented Programming</span></div>
+          <div class="kit-item" data-group="dev"><strong>C Programming</strong><span>Data Structures & Logic</span></div>
+          <div class="kit-item" data-group="dev"><strong>Figma & VS Code</strong><span>UI Prototyping & Dev</span></div>
+          <div class="kit-item" data-group="sys"><strong>PostgreSQL</strong><span>DDL, DML & Queries</span></div>
+          <div class="kit-item" data-group="sys"><strong>pgAdmin 4</strong><span>Schema Management</span></div>
+          <div class="kit-item" data-group="sys"><strong>Cisco Packet Tracer</strong><span>Routing & Subnetting</span></div>
+          <div class="kit-item" data-group="sys"><strong>Git & GitHub</strong><span>Version Control</span></div>
+          <div class="kit-item" data-group="soft"><strong>Problem Solving</strong><span>Root-Cause Debugging</span></div>
+          <div class="kit-item" data-group="soft"><strong>Time Management</strong><span>Deadline-Driven Delivery</span></div>
+          <div class="kit-item" data-group="soft"><strong>Team Collaboration</strong><span>Agile Group Builds</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects -->
+    <section id="projects" class="block-section">
+      <div class="section-title-row">
+        <span class="eyebrow">03 / BUILDS</span>
+        <h2>Featured IT Projects</h2>
+      </div>
+
+      <div class="bento-two">
+        <article class="bento-box project-tile">
+          <div class="proj-meta">
+            <span class="chip">Frontend & API</span>
+            <span class="yr">2026</span>
+          </div>
+          <h3>Visual Quote Web Application</h3>
+          <p>A dynamic quote generator fetching live data from public REST APIs with interactive theme switching and clean responsive cards.</p>
+          <div class="stack-line">HTML • CSS • JavaScript • REST API</div>
+        </article>
+
+        <article class="bento-box project-tile">
+          <div class="proj-meta">
+            <span class="chip">Database Design</span>
+            <span class="yr">2026</span>
+          </div>
+          <h3>Academic Records Relational DB</h3>
+          <p>Normalized PostgreSQL database built with SERIAL primary keys, referential integrity constraints, and multi-table reporting queries.</p>
+          <div class="stack-line">PostgreSQL • SQL • pgAdmin 4</div>
+        </article>
+
+        <article class="bento-box project-tile">
+          <div class="proj-meta">
+            <span class="chip">Network Engineering</span>
+            <span class="yr">2026</span>
+          </div>
+          <h3>Hub-and-Spoke School Topology</h3>
+          <p>Multi-branch campus network simulation utilizing custom IPv4 subnetting, static routes, and default gateway failover.</p>
+          <div class="stack-line">Cisco Packet Tracer • Subnetting • Static Routing</div>
+        </article>
+
+        <article class="bento-box project-tile">
+          <div class="proj-meta">
+            <span class="chip">UI / Web</span>
+            <span class="yr">2025</span>
+          </div>
+          <h3>Personal Developer Portfolio</h3>
+          <p>Semantic HTML5 and custom CSS grid architecture designed from scratch for fast loading and cross-device accessibility.</p>
+          <div class="stack-line">HTML5 • CSS3 • Figma</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Case Studies -->
+    <section id="casestudies" class="block-section">
+      <div class="section-title-row">
+        <span class="eyebrow">04 / ARCHITECTURE</span>
+        <h2>Technical Case Studies</h2>
+      </div>
+
+      <div class="bento-two">
+        <div class="bento-box case-card">
+          <span class="case-num">CASE 01</span>
+          <h3>Standardizing PostgreSQL DDL Scripts</h3>
+          <p><strong>Problem:</strong> Inconsistent auto-increment syntax caused schema import errors across teammate machines.</p>
+          <p style="margin-top: 0.5rem;"><strong>Outcome:</strong> Migrated primary key definitions to native PostgreSQL <code>SERIAL</code> sequences, eliminating deployment errors during lab evaluations.</p>
+        </div>
+
+        <div class="bento-box case-card">
+          <span class="case-num">CASE 02</span>
+          <h3>Optimizing Campus IP Allocation</h3>
+          <p><strong>Problem:</strong> Flat network addressing wasted IP space and increased unnecessary broadcast traffic.</p>
+          <p style="margin-top: 0.5rem;"><strong>Outcome:</strong> Segmented departments using VLSM subnet masks and configured hub-and-spoke routing tables for 100% packet reachability.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Education Side-by-Side -->
+    <section id="journey" class="block-section">
+      <div class="section-title-row">
+        <span class="eyebrow">05 / BACKGROUND</span>
+        <h2>Experience & Education</h2>
+      </div>
+
+      <div class="bento-two">
+        <!-- Experience Column -->
+        <div class="bento-box">
+          <h3 class="col-title">💼 Work Experience</h3>
+          
+          <div class="entry">
+            <div class="entry-top">
+              <strong>Freelance Web Developer</strong>
+              <span>2024 – Present</span>
+            </div>
+            <div class="entry-sub">Self-Employed • Butuan City</div>
+            <p>Build custom static and interactive websites using HTML, CSS, and JavaScript for local clients and student organizations.</p>
+          </div>
+
+          <div class="entry">
+            <div class="entry-top">
+              <strong>IT Support Intern (OJT)</strong>
+              <span>2025</span>
+            </div>
+            <div class="entry-sub">Department of Information & Communications Technology</div>
+            <p>Handled workstation troubleshooting, OS/software setup, and basic network connectivity diagnostics.</p>
+          </div>
+
+          <div class="entry">
+            <div class="entry-top">
+              <strong>Frontend & Database Student Lead</strong>
+              <span>2025 – 2026</span>
+            </div>
+            <div class="entry-sub">BSIT Collaborative Team Projects</div>
+            <p>Co-engineered web interfaces in Figma and structured SQL backends for midterm and final system defenses.</p>
+          </div>
+        </div>
+
+        <!-- Education & Certifications Column -->
+        <div class="bento-box">
+          <h3 class="col-title">🎓 Education & Trainings</h3>
+
+          <div class="entry">
+            <div class="entry-top">
+              <strong>BS in Information Technology</strong>
+              <span>2025 – 2028</span>
+            </div>
+            <div class="entry-sub">Caraga State University – Main Campus</div>
+            <p>Coursework in Object-Oriented Programming, Data Structures, Web Systems, Relational Databases, and Networking.</p>
+          </div>
+
+          <div class="entry">
+            <div class="entry-top">
+              <strong>Senior High School (STEM)</strong>
+              <span>2016 – 2022</span>
+            </div>
+            <div class="entry-sub">Agusan National High School</div>
+            <p>Science, Technology, Engineering, and Mathematics track with focus on analytical problem-solving.</p>
+          </div>
+
+          <div class="entry">
+            <div class="entry-top">
+              <strong>Certifications & Seminars</strong>
+              <span>2024 – 2025</span>
+            </div>
+            <div class="entry-sub">Web Development Training & ICT Programming Seminar</div>
+            <p>Completed hands-on workshops in modern frontend development and software engineering practices.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="block-section">
+      <div class="bento-box contact-banner">
+        <div>
+          <span class="eyebrow">06 / CONNECT</span>
+          <h2>Let’s Build Something Together</h2>
+          <p class="body-p" style="margin-top: 0.4rem;">Open for web development collaborations, IT internships, and software projects.</p>
+          <div class="contact-links">
+            <a href="mailto:pbaaruca@gmail.com">✉️ pbaaruca@gmail.com</a>
+            <a href="tel:+639539213976">📞 +63 953 921 3976</a>
+            <span>📍 Butuan City, Agusan del Norte</span>
+          </div>
+        </div>
+        <a href="mailto:pbaaruca@gmail.com" class="btn-solid">Send an Email ↗</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© <span id="yr"></span> Princess Niña Dane Barruca • Designed & Coded with HTML, CSS & JS</p>
+  </footer>
+
+  <script>
+    document.getElementById("yr").textContent = new Date().getFullYear();
+
+    function filterKit(group, btn) {
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+
+      document.querySelectorAll('.kit-item').forEach(item => {
+        item.style.display = (group === 'all' || item.dataset.group === group) ? 'flex' : 'none';
+      });
+    }
+
+    const modeBtn = document.getElementById('mode-btn');
+    modeBtn.addEventListener('click', () => {
+      document.body.classList.toggle('dark');
+      modeBtn.textContent = document.body.classList.contains('dark') ? '☀️' : '🌙';
+    });
+  </script>
+</body>
+</html>
